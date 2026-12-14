@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Metadatos y hojas de estilo -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios y Arquitectura | SentinelLab</title>
+  <meta name="description" content="Servicios de sandboxing, monitorización de sistemas y redes, arquitectura tecnológica y perfiles Tier 1, 2 y 3.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/logo-sentinellab.svg">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+  <!-- Cabecera fija con logotipo y menú de navegación -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../index.html">
+        <img class="brand__logo" src="../assets/img/logo-sentinellab.svg" alt="Logo SentinelLab">
+        <div class="brand__text">
+          <span class="brand__name">SENTINEL<span>LAB</span></span>
+          <span class="brand__tagline">Advanced Security &amp; Innovation</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+        ☰
+      </button>
+
+      <nav class="site-nav" id="main-nav" aria-label="Navegación principal">
+        <a class="site-nav__link" href="../index.html">Inicio</a>
+        <a class="site-nav__link" href="quienes-somos.html">Quiénes Somos</a>
+        <a class="site-nav__link is-active" href="servicios.html">Servicios</a>
+        <a class="site-nav__link" href="documentacion.html">Documentación</a>
+        <a class="site-nav__link" href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Banner superior de la página Servicios -->
+    <section class="page-banner">
+      <div class="container">
+        <span class="badge badge--teal">Soluciones Técnicas</span>
+        <h1 class="page-banner__title">Servicios y Arquitectura</h1>
+        <p class="page-banner__subtitle">
+          Detección controlada de malware, monitorización de nodos e infraestructura tecnológica segmentada por
+          niveles de soporte.
+        </p>
+      </div>
+    </section>
+
+    <!-- Bloque de servicios principales: Sandboxing y Monitorización de Sistemas/Redes -->
+    <section class="section" id="sandboxing">
+      <div class="container">
+        <div class="grid grid--2">
+          <!-- Tarjeta Servicio 01: análisis aislado de archivos en máquinas virtuales -->
+          <article class="card">
+            <span class="badge badge--teal">Servicio 01</span>
+            <h2 class="card__title">Análisis de Archivos en Sandboxes</h2>
+            <p>
+              Recepción segura de ficheros sospechosos y ejecución controlada en máquinas virtuales Windows y Linux
+              totalmente aisladas de la red administrativa y de producción.
+            </p>
+            <ul class="feature-list">
+              <li>Observación de comportamiento malicioso sin riesgo de propagación.</li>
+              <li>Restauración instantánea de la máquina virtual mediante snapshots.</li>
+              <li>Generación de informes técnicos y custodia de evidencias.</li>
+            </ul>
+          </article>
+
+          <!-- Tarjeta Servicio 02: monitorización continua de recursos y conectividad -->
+          <article class="card" id="monitorizacion">
+            <span class="badge badge--teal">Servicio 02</span>
+            <h2 class="card__title">Monitorización de Sistemas y Redes</h2>
+            <p>
+              Supervisión continua mediante scripts dedicados que recopilan métricas clave de rendimiento, conectividad
+              y superficie de exposición en equipos y servidores.
+            </p>
+            <ul class="feature-list">
+              <li>Consumo de CPU, memoria RAM y espacio en disco.</li>
+              <li>Control de procesos activos y puertos abiertos.</li>
+              <li>Medición de disponibilidad mediante ping, latencia y alertas.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bloque de arquitectura tecnológica: servidor Ubuntu central y segmentación de red -->
+    <section class="section section--alt" id="arquitectura">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Arquitectura Tecnológica</span>
+          <h2 class="section__title">Infraestructura centralizada y segmentada</h2>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="card">
+            <h3 class="card__title">Servidor Central Ubuntu</h3>
+            <p>
+              Aloja el dashboard web corporativo, la base de datos de resultados, los scripts de monitorización y los
+              servicios de orquestación de las sandboxes.
+            </p>
+          </div>
+          <div class="card">
+            <h3 class="card__title">Segmentación y Control de Acceso</h3>
+            <p>
+              La red separa los entornos de pruebas de los sistemas administrativos, aplicando contraseñas
+              individuales, copias de seguridad y permisos estrictos por puesto.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bloque de equipamiento hardware: detalla los perfiles Tier 1, Tier 2 y Tier 3 -->
+    <section class="section" id="hardware">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Equipamiento Corporativo</span>
+          <h2 class="section__title">Perfiles Hardware Tier 1, Tier 2 y Tier 3</h2>
+          <p class="section__lead">
+            Asignamos el equipamiento técnico según el grado de especialización y carga de virtualización requerida.
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <!-- Perfil Tier 1: tareas básicas de gestión y administración -->
+          <article class="card">
+            <span class="badge">Tier 1 · Tareas Básicas</span>
+            <h3 class="card__title">HP ProBook 4 G1i 16"</h3>
+            <ul class="feature-list">
+              <li><strong>CPU:</strong> Intel Core Ultra 7 255U</li>
+              <li><strong>RAM:</strong> 32 GB DDR5</li>
+              <li><strong>Disco:</strong> 1 TB SSD NVMe</li>
+              <li><strong>Gráfica:</strong> Intel Graphics integrada</li>
+              <li><strong>Pantalla:</strong> 16" WUXGA (1920 × 1200)</li>
+              <li><strong>SO:</strong> Windows 11 Pro</li>
+            </ul>
+          </article>
+
+          <!-- Perfil Tier 2: equipos técnicos para virtualización y sandboxes -->
+          <article class="card">
+            <span class="badge badge--teal">Tier 2 · Técnico y VMs</span>
+            <h3 class="card__title">Lenovo ThinkPad P16s</h3>
+            <ul class="feature-list">
+              <li><strong>CPU:</strong> Intel Core Ultra 7 356H</li>
+              <li><strong>RAM:</strong> 32 GB LPCAMM2 LPDDR5X</li>
+              <li><strong>Disco:</strong> 1 TB SSD NVMe</li>
+              <li><strong>Gráfica:</strong> NVIDIA RTX PRO 500 Blackwell 6 GB</li>
+              <li><strong>Pantalla:</strong> 16" WUXGA IPS</li>
+              <li><strong>Conectividad:</strong> Wi-Fi 7, Ethernet, Thunderbolt 4</li>
+            </ul>
+          </article>
+
+          <!-- Perfil Tier 3: portabilidad y altas prestaciones para responsables -->
+          <article class="card">
+            <span class="badge badge--navy">Tier 3 · Responsables</span>
+            <h3 class="card__title">Lenovo ThinkPad X1 Carbon</h3>
+            <ul class="feature-list">
+              <li><strong>CPU:</strong> Intel Core Ultra 7 355</li>
+              <li><strong>RAM:</strong> 32 GB LPDDR5X</li>
+              <li><strong>Disco:</strong> 1 TB SSD NVMe</li>
+              <li><strong>Gráfica:</strong> Intel Graphics integrada</li>
+              <li><strong>Pantalla:</strong> 14" WUXGA IPS</li>
+              <li><strong>Conectividad:</strong> Wi-Fi 7, Bluetooth 5.4, Thunderbolt 4</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página corporativo -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h3 class="footer__title">SentinelLab</h3>
+          <p>Advanced Security &amp; Innovation. Análisis seguro de archivos y monitorización de sistemas y redes.</p>
+        </div>
+        <div>
+          <h3 class="footer__title">Navegación</h3>
+          <ul class="footer__list">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="documentacion.html">Documentación y PDF</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">Contacto</h3>
+          <ul class="footer__list">
+            <li>Gran Via de les Corts Catalanes, 1088 (Barcelona)</li>
+            <li><a href="mailto:sentinellabempresa@gmail.com">sentinellabempresa@gmail.com</a></li>
+            <li><a href="tel:+34647332237">+34 647 33 22 37</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-current-year>2026</span> SentinelLab · Proyecto Intermodular M1713</span>
+        <span>Umar Sharif Muhammad &amp; Juan Esteban Sanchez</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script global para navegación responsive y año del footer -->
+  <script src="../js/main.js"></script>
+</body>
+</html>

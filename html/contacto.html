@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Metadatos y hojas de estilo -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | SentinelLab</title>
+  <meta name="description" content="Contacta con SentinelLab en Barcelona para servicios de análisis en sandbox y monitorización de infraestructura.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/logo-sentinellab.svg">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+  <!-- Cabecera fija con logotipo y menú de navegación -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../index.html">
+        <img class="brand__logo" src="../assets/img/logo-sentinellab.svg" alt="Logo SentinelLab">
+        <div class="brand__text">
+          <span class="brand__name">SENTINEL<span>LAB</span></span>
+          <span class="brand__tagline">Advanced Security &amp; Innovation</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+        ☰
+      </button>
+
+      <nav class="site-nav" id="main-nav" aria-label="Navegación principal">
+        <a class="site-nav__link" href="../index.html">Inicio</a>
+        <a class="site-nav__link" href="quienes-somos.html">Quiénes Somos</a>
+        <a class="site-nav__link" href="servicios.html">Servicios</a>
+        <a class="site-nav__link" href="documentacion.html">Documentación</a>
+        <a class="site-nav__link is-active" href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Banner superior de la página Contacto -->
+    <section class="page-banner">
+      <div class="container">
+        <span class="badge badge--teal">Atención al Cliente</span>
+        <h1 class="page-banner__title">Contacto</h1>
+        <p class="page-banner__subtitle">
+          Comunícate con nuestro equipo en Barcelona o envíanos una consulta sobre nuestros servicios de
+          ciberseguridad y monitorización.
+        </p>
+      </div>
+    </section>
+
+    <!-- Bloque principal de contacto: datos de la empresa y formulario interactivo -->
+    <section class="section">
+      <div class="container grid grid--2">
+        <!-- Columna izquierda: tarjeta con correo, teléfono, direcciones y responsables -->
+        <div class="card">
+          <h2 class="card__title">Información corporativa</h2>
+          <ul class="feature-list">
+            <li><strong>Correo electrónico:</strong> <a href="mailto:sentinellabempresa@gmail.com">sentinellabempresa@gmail.com</a></li>
+            <li><strong>Teléfono:</strong> <a href="tel:+34647332237">+34 647 33 22 37</a></li>
+            <li><strong>Sede principal:</strong> Gran Via de les Corts Catalanes, 1088, Provençals del Poblenou, Barcelona</li>
+            <li><strong>Centro de datos:</strong> Carrer d'Arbúcies, Sant Andreu, Barcelona</li>
+            <li><strong>Responsables:</strong> Juan Esteban Sanchez (Dirección) · Umar Sharif Muhammad (Ciberseguridad)</li>
+          </ul>
+        </div>
+
+        <!-- Columna derecha: formulario validado en cliente mediante js/contact.js -->
+        <div class="card">
+          <h2 class="card__title">Envíanos un mensaje</h2>
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="contact-name">Nombre completo</label>
+              <input class="form-control" id="contact-name" name="name" type="text" placeholder="Tu nombre" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contact-email">Correo electrónico</label>
+              <input class="form-control" id="contact-email" name="email" type="email" placeholder="nombre@empresa.com" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contact-topic">Servicio de interés</label>
+              <select class="form-control" id="contact-topic" name="topic">
+                <option value="sandbox">Análisis de archivos en sandbox</option>
+                <option value="monitorizacion">Monitorización de sistemas y redes</option>
+                <option value="general">Información general / Documentación</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contact-message">Mensaje</label>
+              <textarea class="form-control" id="contact-message" name="message" rows="4" placeholder="Cuéntanos qué necesitas..." required></textarea>
+            </div>
+
+            <button class="btn btn--primary" type="submit">Enviar consulta</button>
+            <div class="form-feedback" id="contact-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página corporativo -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h3 class="footer__title">SentinelLab</h3>
+          <p>Advanced Security &amp; Innovation. Análisis seguro de archivos y monitorización de sistemas y redes.</p>
+        </div>
+        <div>
+          <h3 class="footer__title">Navegación</h3>
+          <ul class="footer__list">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="documentacion.html">Documentación y PDF</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">Contacto</h3>
+          <ul class="footer__list">
+            <li>Gran Via de les Corts Catalanes, 1088 (Barcelona)</li>
+            <li><a href="mailto:sentinellabempresa@gmail.com">sentinellabempresa@gmail.com</a></li>
+            <li><a href="tel:+34647332237">+34 647 33 22 37</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-current-year>2026</span> SentinelLab · Proyecto Intermodular M1713</span>
+        <span>Umar Sharif Muhammad &amp; Juan Esteban Sanchez</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts: navegación global y validación del formulario de contacto -->
+  <script src="../js/main.js"></script>
+  <script src="../js/contact.js"></script>
+</body>
+</html>

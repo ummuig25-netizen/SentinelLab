@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Logo de SentinelLab">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B3B66" />
+      <stop offset="55%" stop-color="#00897B" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <linearGradient id="eyeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00897B" />
+      <stop offset="100%" stop-color="#0B3B66" />
+    </linearGradient>
+  </defs>
+  <!-- Escudo exterior -->
+  <path d="M60 8 L104 24 V56 C104 83 84 103 60 112 C36 103 16 83 16 56 V24 Z" fill="none" stroke="url(#shieldGrad)" stroke-width="6.5" stroke-linejoin="round" />
+  <!-- Escudo interior sutil -->
+  <path d="M60 16 L96 29 V56 C96 78 79 95 60 103 C41 95 24 78 24 56 V29 Z" fill="#0B3B66" fill-opacity="0.06" />
+  <!-- Órbitas atómicas -->
+  <ellipse cx="60" cy="58" rx="28" ry="12" transform="rotate(-30 60 58)" fill="none" stroke="#00897B" stroke-width="2.5" />
+  <ellipse cx="60" cy="58" rx="28" ry="12" transform="rotate(30 60 58)" fill="none" stroke="#0B3B66" stroke-width="2.5" />
+  <ellipse cx="60" cy="58" rx="12" ry="28" fill="none" stroke="#10B981" stroke-width="2" stroke-opacity="0.8" />
+  <!-- Ojo central -->
+  <path d="M36 58 C44 45 76 45 84 58 C76 71 44 71 36 58 Z" fill="#FFFFFF" stroke="#0B3B66" stroke-width="2.5" />
+  <circle cx="60" cy="58" r="8.5" fill="url(#eyeGrad)" />
+  <circle cx="60" cy="58" r="3.5" fill="#0B1F33" />
+  <circle cx="63" cy="55" r="1.6" fill="#FFFFFF" />
+</svg>

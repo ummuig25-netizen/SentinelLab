@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Metadatos y hojas de estilo (rutas relativas desde la carpeta html/) -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiénes Somos | SentinelLab</title>
+  <meta name="description" content="Misión, visión, valores, sedes en Barcelona y organigrama de los 15 trabajadores de SentinelLab.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/logo-sentinellab.svg">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+  <!-- Cabecera fija compartida con el menú de navegación -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../index.html">
+        <img class="brand__logo" src="../assets/img/logo-sentinellab.svg" alt="Logo SentinelLab">
+        <div class="brand__text">
+          <span class="brand__name">SENTINEL<span>LAB</span></span>
+          <span class="brand__tagline">Advanced Security &amp; Innovation</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+        ☰
+      </button>
+
+      <nav class="site-nav" id="main-nav" aria-label="Navegación principal">
+        <a class="site-nav__link" href="../index.html">Inicio</a>
+        <a class="site-nav__link is-active" href="quienes-somos.html">Quiénes Somos</a>
+        <a class="site-nav__link" href="servicios.html">Servicios</a>
+        <a class="site-nav__link" href="documentacion.html">Documentación</a>
+        <a class="site-nav__link" href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Banner superior de la página Quiénes Somos -->
+    <section class="page-banner">
+      <div class="container">
+        <span class="badge badge--teal">Identidad y Equipo</span>
+        <h1 class="page-banner__title">Quiénes Somos</h1>
+        <p class="page-banner__subtitle">
+          Conoce nuestra misión, valores corporativos, instalaciones en Barcelona y la estructura organizativa de
+          SentinelLab.
+        </p>
+      </div>
+    </section>
+
+    <!-- Bloque de Misión, Visión y Valores en tres columnas -->
+    <section class="section">
+      <div class="container">
+        <div class="grid grid--3">
+          <article class="card">
+            <h2 class="card__title">Misión</h2>
+            <p>
+              Facilitar el análisis controlado de archivos sospechosos y la supervisión de equipos y redes mediante una
+              plataforma que reúna resultados, indicadores y alertas en un mismo lugar.
+            </p>
+          </article>
+
+          <article class="card">
+            <h2 class="card__title">Visión</h2>
+            <p>
+              Desarrollar una herramienta integrada que ayude a detectar comportamientos sospechosos, anomalías de red y
+              fallos de infraestructura, y que pueda ampliarse a medida que evolucione el proyecto.
+            </p>
+          </article>
+
+          <article class="card">
+            <h2 class="card__title">Valores</h2>
+            <ul class="feature-list">
+              <li><strong>Seguridad:</strong> pruebas en entornos aislados sin riesgo para la infraestructura.</li>
+              <li><strong>Fiabilidad:</strong> verificación de resultados y custodia de evidencias.</li>
+              <li><strong>Responsabilidad:</strong> documentación y control estricto de accesos.</li>
+              <li><strong>Trabajo en equipo:</strong> reparto de tareas y revisión conjunta.</li>
+              <li><strong>Mejora continua:</strong> detección y corrección proactiva de riesgos.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bloque de sedes físicas: explica la sede principal (Poblenou) y el Centro de Datos (Sant Andreu) -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Ubicación y espacios</span>
+          <h2 class="section__title">Dos sedes en Barcelona con separación física de seguridad</h2>
+          <p class="section__lead">
+            Separamos las actividades administrativas de las técnicas para garantizar un mayor control de acceso.
+          </p>
+        </div>
+
+        <div class="grid grid--2">
+          <!-- Tarjeta de la sede administrativa y laboratorio en Poblenou -->
+          <article class="card">
+            <span class="badge badge--teal">Sede Principal · 157 m²</span>
+            <h3 class="card__title">Provençals del Poblenou</h3>
+            <p class="card__meta">Gran Via de les Corts Catalanes, 1088, Barcelona</p>
+            <ul class="feature-list">
+              <li><strong>Zona 1 (Administrativa):</strong> recepción, oficina de dirección y coordinación, área de documentación y sala de reuniones.</li>
+              <li><strong>Zona 2 (Técnica restringida):</strong> desarrollo y soporte técnico, laboratorio de ciberseguridad con sandboxes, sala de servidores Ubuntu y área de monitorización.</li>
+            </ul>
+          </article>
+
+          <!-- Tarjeta del centro de datos corporativo en Sant Andreu -->
+          <article class="card">
+            <span class="badge badge--navy">Centro de Datos · 81 m²</span>
+            <h3 class="card__title">Sant Andreu (CPD Corporativo)</h3>
+            <p class="card__meta">Carrer d'Arbúcies, Sant Andreu, Barcelona</p>
+            <ul class="feature-list">
+              <li><strong>Capacidad:</strong> 32 racks de servidores distribuidos en 4 filas con pasillo frío y pasillo caliente.</li>
+              <li><strong>Continuidad:</strong> climatización redundante N+1 (3 CRAC + 1 reserva), sala eléctrica SAI/baterías y puesto NOC de monitorización.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bloque de organigrama: resumen de los 3 departamentos y tabla completa de los 15 trabajadores -->
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Organigrama</span>
+          <h2 class="section__title">Plantilla de 15 trabajadores en 3 departamentos</h2>
+          <p class="section__lead">
+            Cada área cuenta con responsabilidades definidas y permisos adaptados a su función.
+          </p>
+        </div>
+
+        <!-- Tarjetas resumen de los 3 departamentos -->
+        <div class="grid grid--3" style="margin-bottom: var(--space-8);">
+          <article class="card dept-card">
+            <span class="badge">DA01 – DA05</span>
+            <h3 class="card__title">Dirección y Administración</h3>
+            <p>
+              Gestión empresarial, coordinación de departamentos, control de documentación, calidad y atención al
+              cliente.
+            </p>
+          </article>
+
+          <article class="card dept-card">
+            <span class="badge badge--teal">CS01 – CS05</span>
+            <h3 class="card__title">Ciberseguridad</h3>
+            <p>
+              Análisis de archivos sospechosos y malware, pruebas en entornos sandbox aislados y elaboración de informes
+              de seguridad.
+            </p>
+          </article>
+
+          <article class="card dept-card">
+            <span class="badge badge--navy">SR01 – SR05</span>
+            <h3 class="card__title">Sistemas y Redes</h3>
+            <p>
+              Mantenimiento del servidor central Ubuntu, infraestructura de red, soporte técnico y monitorización de
+              recursos.
+            </p>
+          </article>
+        </div>
+
+        <!-- Tabla detallada con ID, departamento, nombre y cargo de cada trabajador -->
+        <div class="staff-table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Departamento</th>
+                <th>Trabajador</th>
+                <th>Cargo</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="code-id">DA01</td><td>Dirección y Administración</td><td>Juan Esteban Sanchez</td><td>Director y coordinador</td></tr>
+              <tr><td class="code-id">DA02</td><td>Dirección y Administración</td><td>Jorge Javier Prat Grau</td><td>Responsable de documentación</td></tr>
+              <tr><td class="code-id">DA03</td><td>Dirección y Administración</td><td>Verónic Santas Pulpón</td><td>Responsable de calidad</td></tr>
+              <tr><td class="code-id">DA04</td><td>Dirección y Administración</td><td>Trabajador DA04</td><td>Administrativo</td></tr>
+              <tr><td class="code-id">DA05</td><td>Dirección y Administración</td><td>Trabajador DA05</td><td>Atención al cliente</td></tr>
+              <tr><td class="code-id">CS01</td><td>Ciberseguridad</td><td>Umar Sharif Muhammad Iglesias</td><td>Responsable técnico de ciberseguridad</td></tr>
+              <tr><td class="code-id">CS02</td><td>Ciberseguridad</td><td>Trabajador CS02</td><td>Analista de malware</td></tr>
+              <tr><td class="code-id">CS03</td><td>Ciberseguridad</td><td>Trabajador CS03</td><td>Analista de seguridad</td></tr>
+              <tr><td class="code-id">CS04</td><td>Ciberseguridad</td><td>Trabajador CS04</td><td>Técnico de sandbox</td></tr>
+              <tr><td class="code-id">CS05</td><td>Ciberseguridad</td><td>Trabajador CS05</td><td>Analista de informes</td></tr>
+              <tr><td class="code-id">SR01</td><td>Sistemas y Redes</td><td>Trabajador SR01</td><td>Responsable de sistemas y redes</td></tr>
+              <tr><td class="code-id">SR02</td><td>Sistemas y Redes</td><td>Trabajador SR02</td><td>Administrador de servidores</td></tr>
+              <tr><td class="code-id">SR03</td><td>Sistemas y Redes</td><td>Trabajador SR03</td><td>Técnico de redes</td></tr>
+              <tr><td class="code-id">SR04</td><td>Sistemas y Redes</td><td>Trabajador SR04</td><td>Técnico de soporte informático</td></tr>
+              <tr><td class="code-id">SR05</td><td>Sistemas y Redes</td><td>Trabajador SR05</td><td>Técnico de monitorización</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página corporativo -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h3 class="footer__title">SentinelLab</h3>
+          <p>Advanced Security &amp; Innovation. Análisis seguro de archivos y monitorización de sistemas y redes.</p>
+        </div>
+        <div>
+          <h3 class="footer__title">Navegación</h3>
+          <ul class="footer__list">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="documentacion.html">Documentación y PDF</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">Contacto</h3>
+          <ul class="footer__list">
+            <li>Gran Via de les Corts Catalanes, 1088 (Barcelona)</li>
+            <li><a href="mailto:sentinellabempresa@gmail.com">sentinellabempresa@gmail.com</a></li>
+            <li><a href="tel:+34647332237">+34 647 33 22 37</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-current-year>2026</span> SentinelLab · Proyecto Intermodular M1713</span>
+        <span>Umar Sharif Muhammad &amp; Juan Esteban Sanchez</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script global para navegación responsive y año del footer -->
+  <script src="../js/main.js"></script>
+</body>
+</html>

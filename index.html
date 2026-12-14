@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Metadatos básicos y hojas de estilo de SentinelLab -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SentinelLab | Ciberseguridad y Monitorización de Sistemas</title>
+  <meta name="description" content="SentinelLab: análisis controlado de archivos sospechosos en sandboxes aisladas y monitorización integral de sistemas y redes.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo-sentinellab.svg">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <!-- Cabecera fija con logotipo, botón móvil y menú de navegación principal -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <!-- Logotipo y nombre corporativo con enlace al inicio -->
+      <a class="brand" href="index.html">
+        <img class="brand__logo" src="assets/img/logo-sentinellab.svg" alt="Logo SentinelLab">
+        <div class="brand__text">
+          <span class="brand__name">SENTINEL<span>LAB</span></span>
+          <span class="brand__tagline">Advanced Security &amp; Innovation</span>
+        </div>
+      </a>
+
+      <!-- Botón hamburguesa visible solo en pantallas pequeñas -->
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+        ☰
+      </button>
+
+      <!-- Enlaces principales entre todas las secciones de la web -->
+      <nav class="site-nav" id="main-nav" aria-label="Navegación principal">
+        <a class="site-nav__link is-active" href="index.html">Inicio</a>
+        <a class="site-nav__link" href="html/quienes-somos.html">Quiénes Somos</a>
+        <a class="site-nav__link" href="html/servicios.html">Servicios</a>
+        <a class="site-nav__link" href="html/documentacion.html">Documentación</a>
+        <a class="site-nav__link" href="html/contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Bloque Hero: presentación principal de SentinelLab y botones de acción rápida -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <!-- Columna izquierda: título, descripción de valor y botones de acceso -->
+        <div>
+          <span class="hero__eyebrow">Ciberseguridad &amp; Monitorización · Barcelona</span>
+          <h1 class="hero__title">Análisis seguro en sandboxes y supervisión integral de redes</h1>
+          <p class="hero__subtitle">
+            En SentinelLab combinamos entornos virtuales aislados para analizar archivos sospechosos con
+            monitorización continua de CPU, RAM, procesos, puertos y latencia desde un dashboard web unificado.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="html/servicios.html">Explorar servicios</a>
+            <a class="btn btn--outline-light" href="docs/_2.1%20Definici%C3%B3%20de%20l%27Empresa%20i%20Plans%20Transversals_Sanchez_Juan_Sharif_Umar.docx.pdf" download>
+              Descargar PDF Unificado
+            </a>
+          </div>
+        </div>
+
+        <!-- Columna derecha: tarjeta resumen con indicadores clave de la empresa -->
+        <aside class="hero__panel" aria-label="Resumen operativo de SentinelLab">
+          <h2 class="hero__panel-title">
+            Ecosistema SentinelLab
+            <span class="badge badge--teal">Operativo</span>
+          </h2>
+          <div class="stat-list">
+            <div class="stat-item">
+              <span class="stat-item__label">Sede principal (Poblenou)</span>
+              <span class="stat-item__value">157 m²</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-item__label">Centro de datos (Sant Andreu)</span>
+              <span class="stat-item__value">81 m² · 32 racks</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-item__label">Equipo especializado</span>
+              <span class="stat-item__value">15 profesionales</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-item__label">Entornos de análisis</span>
+              <span class="stat-item__value">VMs Win / Linux</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Bloque de líneas de negocio: explica los 3 pilares técnicos de SentinelLab -->
+    <section class="section">
+      <div class="container">
+        <!-- Encabezado introductorio de la sección -->
+        <div class="section__header">
+          <span class="section__eyebrow">Qué hacemos</span>
+          <h2 class="section__title">Dos líneas tecnológicas integradas en un único panel</h2>
+          <p class="section__lead">
+            Centralizamos la detección de comportamientos maliciosos y el estado de la infraestructura para reducir
+            riesgos y acelerar la respuesta ante incidencias.
+          </p>
+        </div>
+
+        <!-- Rejilla de 3 tarjetas con enlace directo a cada apartado de Servicios -->
+        <div class="grid grid--3">
+          <article class="card">
+            <span class="badge badge--teal">Línea 1</span>
+            <h3 class="card__title">Análisis en Sandboxes</h3>
+            <p>
+              Ejecución controlada de archivos sospechosos en máquinas virtuales Windows y Linux aisladas, con
+              restauración inmediata mediante snapshots y generación automática de informes.
+            </p>
+            <a href="html/servicios.html#sandboxing">Ver detalles →</a>
+          </article>
+
+          <article class="card">
+            <span class="badge badge--teal">Línea 2</span>
+            <h3 class="card__title">Monitorización de Sistemas</h3>
+            <p>
+              Supervisión continua de recursos (CPU, RAM, disco), procesos activos, puertos abiertos, ping y latencia
+              en los equipos y nodos de la infraestructura.
+            </p>
+            <a href="html/servicios.html#monitorizacion">Ver detalles →</a>
+          </article>
+
+          <article class="card">
+            <span class="badge badge--navy">Core</span>
+            <h3 class="card__title">Dashboard Web Centralizado</h3>
+            <p>
+              Alojado en nuestro servidor central Ubuntu, reúne alertas, evidencias, registros de actividad y estado de
+              red en tiempo real para los departamentos autorizados.
+            </p>
+            <a href="html/servicios.html#arquitectura">Ver arquitectura →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bloque destacado de documentación: acceso a la matriz de permisos y descarga del PDF -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="download-banner">
+          <div>
+            <h2>Documentación corporativa — Bloque 2</h2>
+            <p>
+              Consulta la matriz de permisos por departamento o descarga el PDF unificado con el análisis de negocio,
+              espacios, organigrama y perfiles técnicos.
+            </p>
+          </div>
+          <div class="hero__actions">
+            <a class="btn btn--secondary" href="html/documentacion.html">Ver documentación</a>
+            <a class="btn btn--outline-light" href="docs/_2.1%20Definici%C3%B3%20de%20l%27Empresa%20i%20Plans%20Transversals_Sanchez_Juan_Sharif_Umar.docx.pdf" download>
+              Descargar PDF
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página corporativo con descripción, enlaces rápidos y datos de contacto -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h3 class="footer__title">SentinelLab</h3>
+          <p>
+            Advanced Security &amp; Innovation. Especialistas en análisis controlado de archivos sospechosos y
+            monitorización de sistemas y redes.
+          </p>
+        </div>
+        <div>
+          <h3 class="footer__title">Navegación</h3>
+          <ul class="footer__list">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="html/quienes-somos.html">Quiénes Somos</a></li>
+            <li><a href="html/servicios.html">Servicios</a></li>
+            <li><a href="html/documentacion.html">Documentación y PDF</a></li>
+            <li><a href="html/contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">Contacto</h3>
+          <ul class="footer__list">
+            <li>Gran Via de les Corts Catalanes, 1088 (Barcelona)</li>
+            <li><a href="mailto:sentinellabempresa@gmail.com">sentinellabempresa@gmail.com</a></li>
+            <li><a href="tel:+34647332237">+34 647 33 22 37</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-current-year>2026</span> SentinelLab · Proyecto Intermodular M1713</span>
+        <span>Umar Sharif Muhammad &amp; Juan Esteban Sanchez</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script global para el menú móvil y el año automático del pie de página -->
+  <script src="js/main.js"></script>
+</body>
+</html>
